@@ -17,9 +17,7 @@ Drop `InstantCartographer.dll` into `BepInEx/plugins/` (requires BepInExPack Val
 - `ShowMessage` – toast when data was merged.
 
 ## Notes
-- Single-player and hosting: every table in the world is read, however far away.
-- Joining a dedicated server: the client only knows about tables near you, so only those are read.
-- Writing to tables far outside your loaded area only happens in single-player or when hosting.
+- It runs the table's own Read and Write commands (the same as pressing E on each side), so it only affects tables currently loaded around you. It does not read world data behind the game's back.
 
 ## Build
 ```
